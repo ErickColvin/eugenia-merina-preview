@@ -1,4 +1,4 @@
-# Condominio Santa Marta · vista previa
+# Condominio Eugenia Merina · vista previa
 
 Vista previa del boceto: https://erickcolvin.github.io/santa-marta-preview/
 
