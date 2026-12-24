@@ -1,6 +1,6 @@
 # Condominio Eugenia Merina · vista previa
 
-Vista previa del boceto: https://erickcolvin.github.io/santa-marta-preview/
+Vista previa del boceto: https://erickcolvin.github.io/eugenia-merina-preview/
 
 Contiene solo la versión compilada. Todos los datos son ficticios.
 
